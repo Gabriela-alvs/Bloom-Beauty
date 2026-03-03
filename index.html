@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloom Beauty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Bloom Beauty</div>
+    <nav>
+      <ul>
+        <li>Início</li>
+        <li>Produtos</li>
+        <li>
+  <button id="btn-ir-carrinho" style="background: none; border: none; cursor: pointer; font-size: 20px; color: inherit;">
+    🛒
+  </button>
+</li>
+        <li>👤</li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="carousel">
+    <button class="arrow left" onclick="prevSlide()">❮</button>
+
+    <img src="img/img1.png" class="active">
+    <img src="img/img2.png">
+    <img src="img/img3.png">
+    <img src="img/img4.png">
+
+    <button class="arrow right" onclick="nextSlide()">❯</button>
+  </section>
+
+  <section class="catalog">
+    <div class="product" id="1">
+      <img src="img/produto1.avif">
+      <h3>Blush Líquido Rare Beauty</h3>
+      <p>R$ 99,90</p>
+      <button onclick="adicionarAoCarrinho(1, 'Blush Líquido Rare Beauty', 99.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="2">
+      <img src="img/produto2.webp">
+      <h3>Batom Dior</h3>
+      <p>R$ 299,90</p>
+      <button onclick="adicionarAoCarrinho(2, 'Batom Dior', 299.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="3">
+      <img src="img/produto3.jpg">
+      <h3>Body Splash Sol de Janeiro</h3>
+      <p>R$ 179,90</p>
+      <button onclick="adicionarAoCarrinho(3, 'Body Splash Sol de Janeiro', 179.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="4">
+      <img src="img/produto4.avif">
+      <h3>Perfume Sol de Janeiro</h3>
+      <p>R$ 399,90</p>
+      <button onclick="adicionarAoCarrinho(4, 'Perfume Sol de Janeiro', 399.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="5">
+      <img src="img/produto5.avif">
+      <h3>Blush Rare Beauty</h3>
+      <p>R$ 189,90</p>
+      <button onclick="adicionarAoCarrinho(5, 'Blush Rare Beauty', 189.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="6">
+      <img src="img/produto6.webp">
+      <h3>Batom MAC</h3>
+      <p>R$ 139,90</p>
+      <button onclick="adicionarAoCarrinho(6, 'Batom MAC', 139.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="7">
+      <img src="img/produto7.webp">
+      <h3>Paleta CHANEL</h3>
+      <p>R$ 739,90</p>
+      <button onclick="adicionarAoCarrinho(7, 'Paleta CHANEL', 739.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="8">
+      <img src="img/produto8.avif">
+      <h3>Perfume Miss Dior</h3>
+      <p>R$ 639,90</p>
+      <button onclick="adicionarAoCarrinho(8, 'Perfume Miss Dior', 639.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="9">
+      <img src="img/produto9.avif">
+      <h3>Perfume Dior</h3>
+      <p>R$ 506,90</p>
+      <button onclick="adicionarAoCarrinho(9, 'Perfume Dior', 506.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="10">
+      <img src="img/produto10.webp">
+      <h3>Kit Lápis de Boca Nina Makeup</h3>
+      <p>R$ 79,90</p>
+      <button onclick="adicionarAoCarrinho(10, 'Kit Lápis de Boca Nina Makeup', 79.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="11">
+      <img src="img/produto11.webp">
+      <h3>Kit Victoria Secrets Pure Seduction</h3>
+      <p>R$ 309,90</p>
+      <button onclick="adicionarAoCarrinho(11, 'Kit Victoria Secrets Pure Seduction', 309.90)">Comprar</button>
+    </div>
+
+    <div class="product" id="12">
+      <img src="img/produto12.webp">
+      <h3>Kit Victoria Secrets Candied</h3>
+      <p>R$ 409,90</p>
+      <button onclick="adicionarAoCarrinho(12, 'Kit Victoria Secrets Candied', 409.90)">Comprar</button>
+    </div>
+  </section>
+
+  <section class="highlight">
+    <img src="img/destaque.png">
+    <h2>Produto em Destaque</h2>
+    <p>Descubra nossa coleção exclusiva com ofertas especiais!</p>
+  </section>
+
+  <footer>
+    © 2026 Minha Loja - Todos os direitos reservados
+  </footer>
+
+</body>
+<script src="../script.js"></script>
+</html>
+
+<div id="resultado" style="
+  margin-top:20px;
+  padding:15px;
+  background:#fff;
+  border-radius:8px;
+  max-height:300px;
+  overflow:auto;">
+</div>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Carrinho - Bloom Beauty</title>
+  <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Bloom Beauty</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" style="color:white; text-decoration:none;">← Voltar para Loja</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="cart-container">
+    <h1>Seu Carrinho</h1>
+
+    <div class="cart-grid">
+      <div id="itens-carrinho" class="product-list">
+        </div>
+
+      <aside class="cart-summary">
+        <h3>Resumo do Pedido</h3>
+        
+        <div class="summary-details">
+          <div class="row">
+            <span>Subtotal</span>
+            <span class="subtotal-valor">R$ 0,00</span>
+          </div>
+          <div class="row">
+            <span>Entrega</span>
+            <span style="color: #22c55e; font-weight: 600;">Grátis</span>
+          </div>
+        </div>
+
+        <div class="total-row">
+          <span>Total</span>
+          <span id="total-geral">R$ 0,00</span>
+        </div>
+
+        <button class="checkout-btn" onclick="finalizarCompra()">Finalizar Compra</button>
+        <button class="remove-btn" onclick="limparCarrinho()" style="width: 100%; margin-top: 15px; text-align: center; display: block;">
+          Esvaziar Carrinho
+        </button>
+      </aside>
+    </div>  
+  </main>
+
+</body>
+<script src="../script.js"></script>
+</html>
